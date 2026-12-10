@@ -1,0 +1,10 @@
+{
+  "version": "8.37",
+  "files": {
+    "index.html": "d11cd94ea3db9473286a58e129ae130f3864ce203eb99ea71795dc15b3420f9c",
+    "manifest.json": "4019b1dae7cb4347c55bd66879a3a6b16979d81b9759a85b4b553ae334329b9c",
+    "icons/icon-192.png": "aeaa9d920d3b753629232c98efcb330b21805fb8668a8469a35f0b419e8f523d",
+    "icons/icon-512.png": "356db2ef0215d92eb227d60b6db42f06ecb94d88df847576a7dd027d35f7d456",
+    "icons/apple-touch-icon.png": "e8ff308afd3759e73fe9a8574794855c16690b8abd339f7acd8e50380b8d9dd2"
+  }
+}
